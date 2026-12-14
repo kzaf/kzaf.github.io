@@ -927,3 +927,20 @@ h2 {
     transform:none;
   }
 }
+
+/* Released Android apps */
+.store-grid { display:grid; grid-template-columns:repeat(2,minmax(0,1fr)); gap:24px; }
+.store-card { display:flex; flex-direction:column; min-width:0; overflow:hidden; }
+.store-shots { display:flex; align-items:center; justify-content:center; gap:clamp(12px,4vw,27px); height:clamp(222px,29vw,320px); padding:22px; background:radial-gradient(ellipse at 42% 33%,color-mix(in srgb,var(--app-tone) 26%,var(--app-bg)),var(--app-bg) 69%,#0b111c 120%); border-bottom:1px solid var(--line); }
+.store-shots img { display:block; height:100%; width:auto; max-width:42%; object-fit:contain; border-radius:12px; box-shadow:0 12px 30px #0007; }
+.store-card .project-body { flex:1; display:flex; flex-direction:column; align-items:flex-start; }
+.store-heading { display:flex; gap:14px; align-items:center; min-width:0; }
+.store-heading > img { border-radius:13px; flex:none; }
+.store-heading .store-kind { margin:0 0 2px; color:var(--app-tone); font-size:.68rem; font-weight:700; letter-spacing:.12em; }
+.store-heading h3 { margin:0; font-size:clamp(1.35rem,2.4vw,1.8rem); line-height:1.13; overflow-wrap:anywhere; }
+.store-card .store-description { margin:16px 0 18px; max-width:42ch; }
+.store-link { margin-top:auto; display:inline-flex; align-items:center; gap:12px; min-height:44px; padding:7px 13px; border:1px solid color-mix(in srgb,var(--app-tone) 42%,var(--line)); border-radius:8px; color:var(--app-tone); font-weight:650; font-size:.86rem; }
+.store-link:hover { background:var(--app-tone); color:#0a1018; }
+.other-grid .project-card h4 { margin:0 0 8px; font-size:1.16rem; line-height:1.25; }
+@media (max-width:740px) { .store-grid { grid-template-columns:minmax(0,1fr); gap:18px; } .store-shots { height:clamp(235px,64vw,300px); } }
+@media (max-width:360px) { .store-shots { padding-inline:10px; gap:10px; } .store-heading { gap:10px; } }
